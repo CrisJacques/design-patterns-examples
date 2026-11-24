@@ -1,4 +1,4 @@
-## Exemplo: Implementação do padrão Adapter - Monitor VGA se conectando a um computador com porta HDMI
+## Exemplo 1: Implementação do padrão Adapter - Monitor VGA se conectando a um computador com porta HDMI
 
 ### Descrição:
 - Este exemplo é uma analogia com o mundo real para explicar o funcionamento do padrão Adapter: temos um computador
