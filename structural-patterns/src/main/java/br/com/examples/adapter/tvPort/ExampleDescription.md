@@ -9,7 +9,8 @@ um adaptador de VGA para HDMI.
 ### Classes envolvidas:
 - `HDMIToOldMonitorAdapter`: adaptador de classe, que herda de `OldMonitor` e implementa a interface `HDMI`.
 - `HDMIToVGAAdapter`: adaptador de objeto, que implementa a interface `HDMI` e recebe um objeto que implementa `VGA`
-como dependência.
+como dependência. Adaptadores de objeto são em geral mais usados, já que utilizam composição, que costuma ser mais 
+interessante do que herança.
 - `Computer`: classe que representa o computador, que possui uma dependência que deve implementar a interface HDMI.
 - `OldMonitor`: classe que representa um monitor antigo, que implementa a interface VGA, que é incompatível com o que o 
 computador espera.
