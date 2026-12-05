@@ -23,6 +23,7 @@ Os exemplos deste repositório são baseados no curso **[Padrões de Projeto em 
 | Comportamental | Command | `command` | - Comandos para controle de luzes com Alexa (`alexa`)<br/> - Execução e reversão de migrations (`migration`) |
 | Comportamental | Iterator | `iterator` | - Listagem e sumarização de produtos de um carrinho (`cart`)<br/> - Busca de canais de televisão (`tvChannel`) |
 | Comportamental | Strategy | `strategy` | - Operações matemáticas configuráveis (`calc`)<br/> - Gerador de pessoas com combinações de estratégias de alimentação, transporte e trabalho (`person`) |
+| Estrutural | Adapter | `adapter` | - Compatibilização entre portas HDMI e VGA, com adaptadores de objeto e de classe (`tvPort`)<br/> - Aplicação do padrão Adapter em arquitetura hexagonal, com ports e adaptadores externos (`hexagonal`) |
 | Estrutural | Decorator | `decorator` | - Café com opções de leite e dose dupla, sem criar subclasses para cada combinação (`coffeeShop`) |
 | Estrutural | Facade | `facade` | - Central de atendimento com cliente isolado do domínio, dependendo apenas da fachada (`callCenter/isolated`)<br/> - Central de atendimento com cliente dependendo do domínio e da fachada (`callCenter/withDomain`) |
 | Estrutural | Proxy | `proxy` | - Banco e ATM com controle das operações permitidas pelo caixa eletrônico (`bank`)<br/> - Carregamento de recursos com controle de acesso, lazy loading e cache (`remoteResource`) |
@@ -64,6 +65,9 @@ behavioral-patterns/
 
 structural-patterns/
 └── src/main/java/br/com/examples/
+    ├── adapter/
+    │   ├── hexagonal/
+    │   └── tvPort/
     ├── decorator/
     │   └── coffeeShop/
     ├── facade/
@@ -99,6 +103,8 @@ Classes de entrada:
 - `br.com.examples.iterator.tvChannel.Client`
 - `br.com.examples.strategy.calc.Client`
 - `br.com.examples.strategy.person.Client`
+- `br.com.examples.adapter.tvPort.Client`
+- `br.com.examples.adapter.hexagonal.Client`
 - `br.com.examples.decorator.coffeeShop.Client`
 - `br.com.examples.facade.callCenter.isolated.Client`
 - `br.com.examples.facade.callCenter.withDomain.Client`
