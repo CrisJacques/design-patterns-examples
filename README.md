@@ -18,6 +18,7 @@ Os exemplos deste repositório são baseados no curso **[Padrões de Projeto em 
 | --- | --- | --- | --- |
 | Criacional | Builder | `builder` | - Construção clássica de refeições com builders e classe diretora (`classic`)<br/> - Construção com Builder genérico e fluent API (`fluent`)<br/> - Construção funcional com Builder interno e refeição imutável (`functional`) |
 | Criacional | Factory Method | `factory` | - Criação clássica de iPhones, com uma Factory por modelo (`classic`)<br/> - Criação simplificada de iPhones, com uma Factory por geração (`halfSimple`)<br/> - Criação centralizada de iPhones com Simple Factory (`simple`) |
+| Criacional | Singleton | `singleton.connectionPool` | - Pool limitado a duas conexões implementado com Singleton (`singleton`)<br/> - Pool com estado compartilhado entre instâncias via Monostate (`monostate`); em ambos, a terceira consulta não obtém conexão enquanto as duas primeiras não forem devolvidas |
 | Criacional | Abstract Factory | `abstractfactory` | - Criação de iPhones com regras de país e produtos relacionados (`apple`)<br/> - Criação de serviços de aplicação com diferentes implementações de infraestrutura (`app/service`) |
 | Comportamental | Chain of Responsibility | `chain` | - Dispensador de cédulas (`billsDispenser`)<br/> - Fluxo de criação de usuário (`process`) |
 | Comportamental | Command | `command` | - Comandos para controle de luzes com Alexa (`alexa`)<br/> - Execução e reversão de migrations (`migration`) |
@@ -40,13 +41,17 @@ creational-patterns/
     │   │   └── service/
     │   └── apple/
     ├── builder/
-        ├── classic/
-        ├── fluent/
-        └── functional/
-    └── factory/
-        ├── classic/
-        ├── halfSimple/
-        └── simple/
+    │   ├── classic/
+    │   ├── fluent/
+    │   └── functional/
+    ├── factory/
+    │   ├── classic/
+    │   ├── halfSimple/
+    │   └── simple/
+    └── singleton/
+        └── connectionPool/
+            ├── singleton/
+            └── monostate/
 
 behavioral-patterns/
 └── src/main/java/br/com/examples/
@@ -95,6 +100,8 @@ Classes de entrada:
 - `br.com.examples.factory.classic.Client`
 - `br.com.examples.factory.halfSimple.Client`
 - `br.com.examples.factory.simple.Client`
+- `br.com.examples.singleton.connectionPool.singleton.Client`
+- `br.com.examples.singleton.connectionPool.monostate.Client`
 - `br.com.examples.chain.billsDispenser.Client`
 - `br.com.examples.chain.process.Client`
 - `br.com.examples.command.alexa.Client`
