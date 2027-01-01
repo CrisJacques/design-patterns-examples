@@ -23,6 +23,7 @@ Os exemplos deste repositório são baseados no curso **[Padrões de Projeto em 
 | Comportamental | Chain of Responsibility | `chain` | - Dispensador de cédulas (`billsDispenser`)<br/> - Fluxo de criação de usuário (`process`) |
 | Comportamental | Command | `command` | - Comandos para controle de luzes com Alexa (`alexa`)<br/> - Execução e reversão de migrations (`migration`) |
 | Comportamental | Iterator | `iterator` | - Listagem e sumarização de produtos de um carrinho (`cart`)<br/> - Busca de canais de televisão (`tvChannel`) |
+| Comportamental | Observer | `observer` | - Notificação da chegada do aniversariante para interessados em uma festa (`party`)<br/> - Atualização de labels em uma interface gráfica a partir de cliques em botões (`swing`) |
 | Comportamental | Strategy | `strategy` | - Operações matemáticas configuráveis (`calc`)<br/> - Gerador de pessoas com combinações de estratégias de alimentação, transporte e trabalho (`person`) |
 | Comportamental | Template Method | `template` | - Persistência de dados com etapas comuns e pontos de personalização (`persist`)<br/> - Seleção da melhor oferta de um e-commerce entre diferentes regras (`sales`) |
 | Estrutural | Adapter | `adapter` | - Compatibilização entre portas HDMI e VGA, com adaptadores de objeto e de classe (`tvPort`)<br/> - Aplicação do padrão Adapter em arquitetura hexagonal, com ports e adaptadores externos (`hexagonal`) |
@@ -65,6 +66,11 @@ behavioral-patterns/
     ├── iterator/
     │   ├── cart/
     │   └── tvChannel/
+    ├── observer/
+    │   ├── party/
+    │   │   ├── observers/
+    │   │   └── subject/
+    │   └── swing/
     ├── strategy/
     │   ├── calc/
     │   └── person/
@@ -116,6 +122,8 @@ Classes de entrada:
 - `br.com.examples.command.migration.Client`
 - `br.com.examples.iterator.cart.Client`
 - `br.com.examples.iterator.tvChannel.Client`
+- `br.com.examples.observer.party.Client`
+- `br.com.examples.observer.swing.Client`
 - `br.com.examples.strategy.calc.Client`
 - `br.com.examples.strategy.person.Client`
 - `br.com.examples.template.persist.Client`
